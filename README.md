@@ -1,5 +1,7 @@
 # AI Assignments
 
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/) [![Jupyter](https://img.shields.io/badge/Notebooks-Jupyter-orange.svg)]() [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 This repository contains my solutions for five practical Artificial Intelligence homework sets (8 problems total), written in Python. Each problem lives in its own folder with the code or notebook, data/assets, a short README, and the accompanying report.
 
 ## Contents
@@ -64,3 +66,8 @@ Each folder can be run on its own. Folders that need third-party packages includ
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## License & Contact
+
+- **License:** [MIT](LICENSE)
+- **Author:** [Alireza Sepehri](https://github.com/AlirezasDev) · [LinkedIn](https://www.linkedin.com/in/alsep/) · [alsep.ir](https://alsep.ir)
