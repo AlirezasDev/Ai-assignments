@@ -13,6 +13,7 @@ A collection of practical Artificial Intelligence assignments implemented from s
 | [wumpus_world/](wumpus_world/) | **Wumpus World Logical Agent** | Propositional CNF KB, All-Models entailment checking, Propositional Resolution refutation, deterministic safe-frontier BFS agent | [Notebook](wumpus_world/wampus_world.ipynb) · [Implementation Report](wumpus_world/IMPLEMENTATION_REPORT.md) · [Output Analysis](wumpus_world/OUTPUT_ANALYSIS_REPORT.md) |
 | [spam_detection/](spam_detection/) | **Spam Detection (Probability & Naive Bayes)** | From-scratch Bag-of-Words, Laplace smoothing, log-sum-exp Multinomial Naive Bayes, validation tuning, error & log-odds analysis | [Notebook](spam_detection/SpamDetection.ipynb) · [Implementation Report](spam_detection/IMPLEMENTATION_REPORT.md) · [Output Analysis](spam_detection/OUTPUT_ANALYSIS_REPORT.md) |
 | [commute_optimizer/](commute_optimizer/) | **Commute Optimizer (Local Search)** | Complete-state formulation, loop-free detour & crossover operators, Hill Climbing, Simulated Annealing, Local Beam Search, Genetic Algorithm | [main.py](commute_optimizer/main.py) · [benchmark.py](commute_optimizer/benchmark.py) · [Report](commute_optimizer/REPORT.md) |
+| [violent_pacman/](violent_pacman/) | **Violent Pacman AI (Adversarial Search & MCTS)** | Bounded Minimax, iterative-deepening Alpha-Beta pruning, UCT/UCB1 Monte Carlo Tree Search, BFS-mobility & threat-aware heuristic | [student_assignment.py](violent_pacman/student_assignment.py) · [game.py](violent_pacman/game.py) · [Report](violent_pacman/REPORT.md) |
 
 ---
 
@@ -25,6 +26,7 @@ Ai-assignments/
 ├── wumpus_world/            # Wumpus World propositional logic agents & benchmark
 ├── spam_detection/          # BoW + Multinomial Naive Bayes spam classifier
 ├── commute_optimizer/       # Time-dependent urban routing via Local Search
+├── violent_pacman/          # Minimax, Alpha-Beta & MCTS agents for Pacman
 ├── .gitignore
 ├── LICENSE                  # MIT License
 └── README.md
