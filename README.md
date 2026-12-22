@@ -11,6 +11,7 @@ A collection of practical Artificial Intelligence assignments implemented from s
 | [spacex_mdp_lander/](spacex_mdp_lander/) | **SpaceX Autonomous Booster Landing (MDP)** | Exact finite MDP, vectorized Value Iteration, Policy Iteration (sparse linear `spsolve` & iterative evaluation), Monte Carlo benchmarking | [Notebook](spacex_mdp_lander/SpaceX_MDP_Lander.ipynb) · [Implementation Report](spacex_mdp_lander/IMPLEMENTATION_REPORT.pdf) · [Output Report](spacex_mdp_lander/OUTPUT_REPORT.pdf) |
 | [bayesian_network/](bayesian_network/) | **Commute Arrival Prediction (Bayesian Network)** | Causal DAG & Kahn's topological sort, Laplace-smoothed CPT learning, exact chain-rule & empirical inference, Prior / Rejection / Likelihood Weighting / Gibbs sampling | [bayes_net.py](bayesian_network/bayes_net.py) · [inference.py](bayesian_network/inference.py) · [sampling.py](bayesian_network/sampling.py) · [Implementation Report](bayesian_network/IMPLEMENTATION_REPORT.pdf) · [Output Analysis](bayesian_network/OUTPUT_ANALYSIS_REPORT.pdf) |
 | [wumpus_world/](wumpus_world/) | **Wumpus World Logical Agent** | Propositional CNF KB, All-Models entailment checking, Propositional Resolution refutation, deterministic safe-frontier BFS agent | [Notebook](wumpus_world/wampus_world.ipynb) · [Implementation Report](wumpus_world/IMPLEMENTATION_REPORT.md) · [Output Analysis](wumpus_world/OUTPUT_ANALYSIS_REPORT.md) |
+| [spam_detection/](spam_detection/) | **Spam Detection (Probability & Naive Bayes)** | From-scratch Bag-of-Words, Laplace smoothing, log-sum-exp Multinomial Naive Bayes, validation tuning, error & log-odds analysis | [Notebook](spam_detection/SpamDetection.ipynb) · [Implementation Report](spam_detection/IMPLEMENTATION_REPORT.md) · [Output Analysis](spam_detection/OUTPUT_ANALYSIS_REPORT.md) |
 
 ---
 
@@ -21,6 +22,7 @@ Ai-assignments/
 ├── spacex_mdp_lander/       # Falcon 9 booster landing MDP controller & reports
 ├── bayesian_network/        # Commute Bayesian network, inference & sampling
 ├── wumpus_world/            # Wumpus World propositional logic agents & benchmark
+├── spam_detection/          # BoW + Multinomial Naive Bayes spam classifier
 ├── .gitignore
 ├── LICENSE                  # MIT License
 └── README.md
