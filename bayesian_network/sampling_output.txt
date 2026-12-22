@@ -1,0 +1,34 @@
+Query: P(car_trouble | commute_time=Long, weather=Snowy)
+Samples per method: 20000   seed: 1
+Exact answer by enumeration: No: 0.8697  Yes: 0.1303
+
+prior sampling
+              estimate   exact P(target), no evidence
+  No            0.8974                         0.9003
+  Yes           0.1026                         0.0997
+  samples used: 20000   largest error: 0.0029   time: 318.0 ms
+
+rejection sampling
+              estimate                          exact
+  No            0.8696                         0.8697
+  Yes           0.1304                         0.1303
+  samples used: 1173 of 20000 kept   largest error: 0.0002   time: 286.7 ms
+
+likelihood sampling
+              estimate                          exact
+  No            0.8684                         0.8697
+  Yes           0.1316                         0.1303
+  samples used: 20000   largest error: 0.0014   time: 227.8 ms
+
+gibbs sampling
+              estimate                          exact
+  No            0.8696                         0.8697
+  Yes           0.1304                         0.1303
+  samples used: 20000   largest error: 0.0001   time: 702.1 ms
+
+Summary (the prior row estimates P(target) and ignores the evidence)
+  method        samples used  largest error  time (ms)
+  prior                20000         0.0029      318.0
+  rejection             1173         0.0002      286.7
+  likelihood           20000         0.0014      227.8
+  gibbs                20000         0.0001      702.1

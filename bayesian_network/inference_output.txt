@@ -1,0 +1,32 @@
+
+Query 1: P(arrival_hour | day_type=Weekday, weather=Rainy, bedtime=Late, wake_time=Late, traffic=High, commute_time=Long)
+               network      data
+  6AM           0.0135    0.0000
+  7AM           0.2124    0.2759
+  8AM           0.7741    0.7241
+  rows of the CSV that match the evidence: n = 87
+  largest difference between network and data: 0.0635
+  time:  network     0.07 ms   |   data (scan the rows)     6.00 ms
+
+Query 2: P(car_trouble | commute_time=Long, weather=Snowy, traffic=High)
+               network      data
+  No            0.8806    0.8860
+  Yes           0.1194    0.1140
+  rows of the CSV that match the evidence: n = 307
+  largest difference between network and data: 0.0054
+  time:  network     0.89 ms   |   data (scan the rows)     3.39 ms
+
+Query 3: P(arrival_hour | day_type=Weekend, weather=Snowy, bedtime=Late, wake_time=Late, car_trouble=No, traffic=High, commute_time=Long)
+               network      data
+  6AM           0.0135    0.0000
+  7AM           0.2124    0.1250
+  8AM           0.7741    0.8750
+  rows of the CSV that match the evidence: n = 8
+  largest difference between network and data: 0.1009
+  time:  network     0.03 ms   |   data (scan the rows)     3.46 ms
+
+Summary
+   query   network (ms)    data (ms)   rows matched
+       1           0.07         6.00             87
+       2           0.89         3.39            307
+       3           0.03         3.46              8
