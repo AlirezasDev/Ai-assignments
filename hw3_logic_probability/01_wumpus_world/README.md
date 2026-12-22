@@ -67,7 +67,7 @@ Both methods track detailed work metrics (`entailment_calls`, `assignments_exami
 
 ## How to Run
 
-From inside the `wumpus_world/` directory:
+From inside the `hw3_logic_probability/01_wumpus_world/` directory:
 
 ```bash
 pip install -r requirements.txt

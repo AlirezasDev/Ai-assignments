@@ -55,7 +55,7 @@ The heuristic $h(n)$ is the shortest distance from the current room to `G` in th
 
 ## How to Run
 
-From inside the `escape_room/` directory:
+From inside the `hw1_search_csp/01_escape_room/` directory:
 
 ```bash
 python escape_room.py

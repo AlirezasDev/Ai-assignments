@@ -131,7 +131,7 @@ Data from [scaling_results.csv](scaling_results.csv):
 1. Clone the repository and enter this assignment directory:
    ```bash
    git clone https://github.com/AlirezasDev/Ai-assignments.git
-   cd Ai-assignments/spacex_mdp_lander
+   cd Ai-assignments/hw5_mdp/spacex_mdp_lander
    ```
 
 2. Create a virtual environment and install dependencies:

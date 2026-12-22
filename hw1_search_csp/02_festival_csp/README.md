@@ -62,7 +62,7 @@ Backtracks: 2                     Backtracks: 0
 
 ## How to Run
 
-From inside the `festival_csp/` directory:
+From inside the `hw1_search_csp/02_festival_csp/` directory:
 
 ```bash
 python festival_csp.py --mode simple

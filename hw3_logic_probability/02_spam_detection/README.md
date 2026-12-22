@@ -59,7 +59,7 @@ After removing **33 exact duplicates** from **5,728** messages, the cleaned data
 
 ## How to Run
 
-From inside the `spam_detection/` directory:
+From inside the `hw3_logic_probability/02_spam_detection/` directory:
 
 ```bash
 pip install -r requirements.txt

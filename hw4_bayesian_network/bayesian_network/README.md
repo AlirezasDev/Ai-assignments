@@ -75,7 +75,7 @@ Exact posterior by enumeration: **`No: 0.8697`, `Yes: 0.1303`**
 
 ## How to Run
 
-From inside the `bayesian_network/` directory:
+From inside the `hw4_bayesian_network/bayesian_network/` directory:
 
 ```bash
 pip install -r requirements.txt
