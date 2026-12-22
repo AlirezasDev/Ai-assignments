@@ -12,7 +12,7 @@ A collection of practical Artificial Intelligence assignments implemented from s
 | [bayesian_network/](bayesian_network/) | **Commute Arrival Prediction (Bayesian Network)** | Causal DAG & Kahn's topological sort, Laplace-smoothed CPT learning, exact chain-rule & empirical inference, Prior / Rejection / Likelihood Weighting / Gibbs sampling | [bayes_net.py](bayesian_network/bayes_net.py) · [inference.py](bayesian_network/inference.py) · [sampling.py](bayesian_network/sampling.py) · [Implementation Report](bayesian_network/IMPLEMENTATION_REPORT.pdf) · [Output Analysis](bayesian_network/OUTPUT_ANALYSIS_REPORT.pdf) |
 | [wumpus_world/](wumpus_world/) | **Wumpus World Logical Agent** | Propositional CNF KB, All-Models entailment checking, Propositional Resolution refutation, deterministic safe-frontier BFS agent | [Notebook](wumpus_world/wampus_world.ipynb) · [Implementation Report](wumpus_world/IMPLEMENTATION_REPORT.md) · [Output Analysis](wumpus_world/OUTPUT_ANALYSIS_REPORT.md) |
 | [spam_detection/](spam_detection/) | **Spam Detection (Probability & Naive Bayes)** | From-scratch Bag-of-Words, Laplace smoothing, log-sum-exp Multinomial Naive Bayes, validation tuning, error & log-odds analysis | [Notebook](spam_detection/SpamDetection.ipynb) · [Implementation Report](spam_detection/IMPLEMENTATION_REPORT.md) · [Output Analysis](spam_detection/OUTPUT_ANALYSIS_REPORT.md) |
-| [commute_optimizer/](commute_optimizer/) | **Commute Optimizer (Local Search)** | Complete-state route & departure optimization under dynamic Gaussian congestion: Hill Climbing, Simulated Annealing, Local Beam Search, Genetic Algorithm | [algorithms/](commute_optimizer/algorithms/) · [Implementation Report](commute_optimizer/IMPLEMENTATION_REPORT.md) · [Output Analysis](commute_optimizer/OUTPUT_ANALYSIS_REPORT.md) |
+| [commute_optimizer/](commute_optimizer/) | **Commute Optimizer (Local Search)** | Complete-state formulation, loop-free detour & crossover operators, Hill Climbing, Simulated Annealing, Local Beam Search, Genetic Algorithm | [main.py](commute_optimizer/main.py) · [benchmark.py](commute_optimizer/benchmark.py) · [Report](commute_optimizer/REPORT.md) |
 
 ---
 
@@ -24,7 +24,7 @@ Ai-assignments/
 ├── bayesian_network/        # Commute Bayesian network, inference & sampling
 ├── wumpus_world/            # Wumpus World propositional logic agents & benchmark
 ├── spam_detection/          # BoW + Multinomial Naive Bayes spam classifier
-├── commute_optimizer/       # Time-dependent urban commute local search suite
+├── commute_optimizer/       # Time-dependent urban routing via Local Search
 ├── .gitignore
 ├── LICENSE                  # MIT License
 └── README.md

@@ -44,16 +44,16 @@ All solvers keep the best objective value seen in `self.history`; `iterations` r
 
 The complete toy instance has 12 simple directed routes and 13 legal departure times, or 156 complete configurations. Enumerating those configurations gives an exact optimum of 41.7726 minutes, so the best value reported below matches the exhaustive baseline for this small benchmark.
 
-| Algorithm | Best travel time \\(f(x^*)\\) | Departure | Mean runtime (s) | Mean iterations |
+| Algorithm | Best travel time $f(x^*)$ | Departure | Mean runtime (s) | Mean iterations |
 |---|---:|---|---:|---:|
-| Hill Climbing | 41.7726 min | 08:45 | 0.0203 | 48.8 |
-| Simulated Annealing | 41.7726 min | 08:45 | 0.1728 | 1457 |
-| Local Beam Search | 41.7726 min | 08:45 | 0.0043 | 2.2 |
-| Genetic Algorithm | 41.7726 min | 08:45 | 0.2866 | 120 |
+| Hill Climbing | 41.7726 min | 08:45 | 0.0186 | 48.8 |
+| Simulated Annealing | 41.7726 min | 08:45 | 0.1629 | 1457 |
+| Local Beam Search | 41.7726 min | 08:45 | 0.0042 | 2.2 |
+| Genetic Algorithm | 41.7726 min | 08:45 | 0.2965 | 120 |
 
 **Best route returned by all four algorithms:** `Home → B1 → B2 → H2 → Uni`.
 
-The best result is the same across all four methods in this small graph. Beam Search used the fewest iterations on average. Hill Climbing had the lowest mean runtime. Simulated Annealing spent more iterations exploring and cooling, while the Genetic Algorithm ran the configured 120 generations. The number of iterations is not directly comparable as an equal unit of work: one beam iteration evaluates successors from several states, and one GA generation evaluates many population members.
+The best result is the same across all four methods in this small graph. Local Beam Search used the fewest iterations on average and achieved the lowest mean runtime (0.0042 s). Simulated Annealing spent more iterations exploring and cooling, while the Genetic Algorithm ran the configured 120 generations. The number of iterations is not directly comparable as an equal unit of work: one beam iteration evaluates successors from several states, and one GA generation evaluates many population members.
 
 ## 5. Convergence comparison
 
