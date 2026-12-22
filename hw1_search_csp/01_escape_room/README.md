@@ -1,61 +1,46 @@
-# Escape Room Search — Uniform Cost Search (UCS) & A*
+# Escape Room (UCS and A*)
 
-A pure-Python state-space search assignment modeling a locked-room escape puzzle with key-dependent transitions, comparing **Uniform Cost Search (UCS)** against **A\* Search** guided by a relaxed-problem shortest-distance heuristic.
+This problem models escaping a set of locked rooms with two keys and compares Uniform Cost Search (UCS) against A* using a relaxed-graph heuristic. It only uses the Python standard library.
 
-No external dependencies are required — only the Python standard library.
+## Problem setup
 
----
+- State: `(room, has_red_key, has_blue_key)`. Storing only the room name is not enough because arriving at the same room with different keys changes which moves are legal. For instance, `S -> B -> D` costs 3 without the red key, while `S -> A -> C -> D` costs 6 with both keys.
+- Initial state: `(S, False, False)`
+- Key pickup (automatic on entry): red key in `C`, blue key in `D`.
+- Lock rules: moving between `D` and `E` requires the red key; entering `G` from any room requires the blue key.
+- Goal test: `room == G` (which automatically means the blue key has been collected).
+- Action cost: undirected edge weights defined in [escape_room.json](escape_room.json).
 
-## Problem Formulation
+## Results
 
-- **State:** `(room, has_red_key, has_blue_key)` — tracking keys is required because reaching the same room with different keys unlocks different legal moves (e.g., `S -> B -> D` costs 3 without the red key, while `S -> A -> C -> D` costs 6 with both keys).
-- **Initial State:** `(S, False, False)`
-- **Keys (auto-collected on entry):** Red key in `C`, Blue key in `D`.
-- **Move restrictions:**
-  - Edge `D–E` requires the **red key**.
-  - Entering `G` from any room requires the **blue key**.
-- **Goal Test:** `room == G` (necessarily with the blue key).
-- **Action Cost:** Undirected edge weights from [escape_room.json](escape_room.json).
-
----
-
-## Results Comparison
-
-| Metric | Uniform Cost Search (UCS) | A\* Search | Improvement |
+| Metric | UCS | A* | Change |
 |---|---:|---:|---:|
-| **Final Path** | `S -> A -> C -> D -> E -> G` | `S -> A -> C -> D -> E -> G` | Identical |
-| **Keys Collected** | `['red', 'blue']` | `['red', 'blue']` | — |
-| **Total Cost** | 9 | **9** | Optimal |
-| **Expanded Nodes** | 17 | **7** | **−10 (−58.8%)** |
+| Final path | `S -> A -> C -> D -> E -> G` | `S -> A -> C -> D -> E -> G` | Same |
+| Keys collected | `['red', 'blue']` | `['red', 'blue']` | Same |
+| Total cost | 9 | 9 | Optimal |
+| Expanded nodes | 17 | 7 | -10 (-58.8%) |
 
----
+## Heuristic notes
 
-## Admissible Heuristic Analysis
-
-The heuristic $h(n)$ is the shortest distance from the current room to `G` in the **relaxed problem** (all key locks removed, original edge costs preserved):
+$h(n)$ is the shortest distance from the current room to `G` in the relaxed graph where all key locks are ignored and edge costs stay the same:
 
 | Room | `S` | `A` | `B` | `C` | `D` | `E` | `G` |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **$h(n)$** | 6 | 7 | 5 | 5 | 3 | 2 | 0 |
+| $h(n)$ | 6 | 7 | 5 | 5 | 3 | 2 | 0 |
 
-- **$h(n)$ is admissible** because relaxing key constraints only adds allowed paths without increasing any edge cost, so $h(n) \le h^*(n)$ for every state.
-- **$h'(n) = h(n) + 3 \times \text{UncollectedKeys}(n)$ is NOT admissible:** at the initial state `(S, False, False)`, $h'(S) = 6 + 3 \times 2 = 12 > 9 = h^*(S)$.
+$h(n)$ is admissible because dropping the lock requirements can only add legal paths without raising any edge cost, so $h(n) \le h^*(n)$.
 
----
+The alternative $h'(n) = h(n) + 3 \times \text{UncollectedKeys}(n)$ is not admissible. At the initial state `(S, False, False)`, $h'(S) = 6 + 3 \times 2 = 12$, which overestimates the true optimal cost of 9.
 
 ## Files
 
-| File | Description |
-|---|---|
-| [escape_room.py](escape_room.py) | Complete implementation of `can_move`, `get_successors`, `ucs`, `relaxed_distance`, and `astar` (TODOs 1–5). |
-| [escape_room.json](escape_room.json) | Room graph, edge costs, start/goal, and key locations. |
-| [ESCAPE_ROOM_REPORT.pdf](ESCAPE_ROOM_REPORT.pdf) | Full Persian report covering search modeling, UCS vs. A\* results, state-space analysis, and heuristic admissibility proofs. |
+- [escape_room.py](escape_room.py): implementations of `can_move`, `get_successors`, `ucs`, `relaxed_distance`, and `astar`.
+- [escape_room.json](escape_room.json): graph edges, costs, start/goal rooms, and key locations.
+- [ESCAPE_ROOM_REPORT.pdf](ESCAPE_ROOM_REPORT.pdf): Persian write-up covering problem modeling, results, state-space reasoning, and the admissibility proofs.
 
----
+## Run
 
-## How to Run
-
-From inside the `hw1_search_csp/01_escape_room/` directory:
+From `hw1_search_csp/01_escape_room/`:
 
 ```bash
 python escape_room.py

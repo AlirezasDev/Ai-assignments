@@ -1,34 +1,34 @@
-# Wumpus World Logical Agent — Propositional Inference Comparison
+# Wumpus World Logical Agent
 
-A propositional-logic **Wumpus World** agent comparing two exact, independent inference engines over a shared CNF knowledge base on eight fixed 4×4 worlds:
+Compares two propositional-logic inference procedures on the same CNF knowledge base across eight fixed 4x4 Wumpus World maps:
 
-- **Method A — All-Models Checking:** exhaustive truth-table / model enumeration searching for a counterexample to `KB ⊨ query`.
-- **Method B — Propositional Resolution:** refutation by adding `{¬query}` and deriving the empty clause via clause resolution.
+- All-Models Checking (Method A): enumerates complete truth assignments to look for a counterexample to `KB |= query`.
+- Propositional Resolution (Method B): adds `{¬query}` and resolves clauses until the empty clause is derived or the closure stabilizes.
 
-Core inference logic uses only the Python standard library (no SAT solver or external logic library). `matplotlib` is used only for static visualization.
+The inference code only uses the Python standard library; `matplotlib` is used for the static plots.
 
----
+## Results
 
-## Key Results
+All four supplied correctness tests pass for both methods, and the two agents choose identical routes in 8/8 worlds.
 
-All four supplied correctness tests pass for both methods, and both agents select **identical routes in 8/8 worlds**.
-
-| Method | Gold Returned | Median Time (ms) | Mean Time (ms) | Std. Dev. (ms) | Median Work |
+| Method | Gold returned | Median time (ms) | Mean time (ms) | Std. dev. (ms) | Median work |
 |---|---:|---:|---:|---:|---:|
-| **All-Models** | 1/8 | 35.720 | 181.018 | 274.932 | 22,813.5 assignments |
-| **Resolution** | 1/8 | 4.506 | 4.867 | 4.713 | 3,768 clause pairs |
+| All-Models | 1/8 | 35.720 | 181.018 | 274.932 | 22,813.5 assignments |
+| Resolution | 1/8 | 4.506 | 4.867 | 4.713 | 3,768 clause pairs |
 
-By median reasoning time across the eight worlds (`TIMING_REPEATS = 3` per world-method pair), **Resolution was ~7.93× faster** than All-Models checking.
+Based on median reasoning time (`TIMING_REPEATS = 3` per world-method pair), Resolution was about 7.93x faster than All-Models checking.
 
-### Fixed World 1 — Identical Agent Route
+### Fixed world 1 route
+
 ![Fixed world 1 and the two agents' identical route](fixed_world_demo.png)
 
-### Timing Distribution & Logical Work Comparison
+### Timing and logical work
+
 ![Timing distribution and median logical work](benchmark_comparison.png)
 
-### Per-World Summary
+### Per-world counts
 
-| World | All-Models Assignments | Resolution Clause Pairs | Moves | Gold Returned |
+| World | All-Models assignments | Resolution clause pairs | Moves | Gold returned |
 |---:|---:|---:|---:|:---:|
 | 1 | 471,981 | 7,448 | 22 | Yes |
 | 2 | 188,491 | 8,326 | 14 | No |
@@ -39,43 +39,28 @@ By median reasoning time across the eight worlds (`TIMING_REPEATS = 3` per world
 | 7 | 37,940 | 4,830 | 12 | No |
 | 8 | 7,687 | 2,706 | 8 | No |
 
----
-
-## Implemented Functions
+## Implemented functions
 
 Completed inside [wampus_world.ipynb](wampus_world.ipynb):
 
-- **Method A (All-Models Checking):** `literal_value`, `clause_value`, `all_models_entails`
-- **Method B (Propositional Resolution):** `resolve_pair`, `resolution_entails`
+- Method A: `literal_value`, `clause_value`, `all_models_entails`
+- Method B: `resolve_pair`, `resolution_entails`
 
-Both methods track detailed work metrics (`entailment_calls`, `assignments_examined` / `clause_pairs`, `resolvents_generated`, `clauses_derived`) and share the exact same deterministic BFS-based safe-frontier agent policy.
-
----
+Both track work counters (`entailment_calls`, `assignments_examined` / `clause_pairs`, `resolvents_generated`, `clauses_derived`) and feed the same deterministic BFS safe-frontier agent.
 
 ## Files
 
-| File | Description |
-|---|---|
-| [wampus_world.ipynb](wampus_world.ipynb) | Completed and executed notebook with environment, CNF KB, both inference engines, correctness tests, fixed-world demo, and 8-world benchmark. |
-| [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) / [PDF](IMPLEMENTATION_REPORT.pdf) | Architecture and logic walkthrough of the environment, CNF encoding, Method A, Method B, and shared agent. |
-| [OUTPUT_ANALYSIS_REPORT.md](OUTPUT_ANALYSIS_REPORT.md) / [PDF](OUTPUT_ANALYSIS_REPORT.pdf) | Full benchmark analysis, per-world tables, and answers to all 14 analytical questions. |
-| [fixed_world_demo.png](fixed_world_demo.png) | Visualization of fixed world 1 and the identical agent route. |
-| [benchmark_comparison.png](benchmark_comparison.png) | Reasoning-time and logical-work comparison chart. |
-| [requirements.txt](requirements.txt) | Notebook and plotting dependencies (`notebook`, `matplotlib`). |
+- [wampus_world.ipynb](wampus_world.ipynb): executed notebook with the environment, CNF KB, both solvers, tests, demo, and benchmark. (Retains the original assignment filename.)
+- [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) / [PDF](IMPLEMENTATION_REPORT.pdf): design notes for the environment, CNF encoding, both methods, and the shared agent.
+- [OUTPUT_ANALYSIS_REPORT.md](OUTPUT_ANALYSIS_REPORT.md) / [PDF](OUTPUT_ANALYSIS_REPORT.pdf): benchmark discussion and answers to all 14 analysis questions.
+- [fixed_world_demo.png](fixed_world_demo.png) and [benchmark_comparison.png](benchmark_comparison.png): figures extracted from the notebook outputs.
+- [requirements.txt](requirements.txt): `notebook` and `matplotlib`.
 
----
+## Run
 
-## How to Run
-
-From inside the `hw3_logic_probability/01_wumpus_world/` directory:
+From `hw3_logic_probability/01_wumpus_world/`:
 
 ```bash
 pip install -r requirements.txt
 jupyter notebook wampus_world.ipynb
 ```
-
----
-
-## Note on Filenames
-
-The directory uses the standard spelling `wumpus_world/`, while the notebook retains the original assignment filename `wampus_world.ipynb`.

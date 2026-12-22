@@ -1,29 +1,25 @@
 # Commute Optimizer: Urban Route & Departure Scheduling via Local Search
 
-An extensible benchmarking environment and completed practical assignment for solving dynamic urban commute problems using Classical Artificial Intelligence and Local Search heuristics.
+Local search solutions for a time-dependent urban commute problem, built on top of the course benchmark harness. This problem is also kept in a separate repo at [AlirezasDev/commute-optimizer](https://github.com/AlirezasDev/commute-optimizer).
 
-> **Standalone Repository:** Also published separately at [AlirezasDev/commute-optimizer](https://github.com/AlirezasDev/commute-optimizer).
+## Summary of results
 
----
+All five required modules in `algorithms/` are implemented (`operators.py`, `hill_climbing.py`, `simulated_annealing.py`, `beam_search.py`, `genetic_algorithm.py`). On the default `toy_graph.json` and `rush_hour.json` instance (5 seeds), the exact optimum over all 156 valid configurations is 41.7726 min. Every algorithm finds that optimum (`Home -> B1 -> B2 -> H2 -> Uni`, departing at `08:45`; raw numbers in [benchmark_results.csv](benchmark_results.csv)):
 
-## Completed Solution & Benchmark Summary
-
-All five required modules in `algorithms/` are implemented (`operators.py`, `hill_climbing.py`, `simulated_annealing.py`, `beam_search.py`, `genetic_algorithm.py`). On the default `toy_graph.json` / `rush_hour.json` benchmark (5 seeds, exact optimum **41.7726 min** over all 156 valid configurations), all four algorithms reach the optimal solution **`Home → B1 → B2 → H2 → Uni`** departing at **`08:45`** ([benchmark_results.csv](benchmark_results.csv)):
-
-| Algorithm | Best $f(x^*)$ | Departure | Mean Runtime (s) | Mean Iterations |
+| Algorithm | Best $f(x^*)$ | Departure | Mean runtime (s) | Mean iterations |
 |---|---:|---|---:|---:|
-| **Hill Climbing** | 41.7726 min | 08:45 | 0.0186 | 48.8 |
-| **Simulated Annealing** | 41.7726 min | 08:45 | 0.1629 | 1457.0 |
-| **Local Beam Search** | 41.7726 min | 08:45 | **0.0042** | **2.2** |
-| **Genetic Algorithm** | 41.7726 min | 08:45 | 0.2965 | 120.0 |
+| Hill Climbing | 41.7726 min | 08:45 | 0.0186 | 48.8 |
+| Simulated Annealing | 41.7726 min | 08:45 | 0.1629 | 1457.0 |
+| Local Beam Search | 41.7726 min | 08:45 | 0.0042 | 2.2 |
+| Genetic Algorithm | 41.7726 min | 08:45 | 0.2965 | 120.0 |
 
 ![Convergence comparison](convergence_comparison.png)
 
-### Reports
+## Reports
 
-- **[REPORT.md](REPORT.md)** / **[report.pdf](report.pdf)** — Combined implementation report, experimental results, sensitivity probes, and answers to all 7 analytical questions.
-- **[IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md)** / **[PDF](IMPLEMENTATION_REPORT.pdf)** — Operator design, cycle-free validity guarantees, and algorithm implementations.
-- **[OUTPUT_ANALYSIS_REPORT.md](OUTPUT_ANALYSIS_REPORT.md)** / **[PDF](OUTPUT_ANALYSIS_REPORT.pdf)** — Detailed benchmark comparison, convergence analysis, and analytical Q&A.
+- [REPORT.md](REPORT.md) / [report.pdf](report.pdf): combined implementation report, benchmark tables, sensitivity checks, and answers to all 7 questions.
+- [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) / [PDF](IMPLEMENTATION_REPORT.pdf): neighborhood/crossover operators and algorithm details.
+- [OUTPUT_ANALYSIS_REPORT.md](OUTPUT_ANALYSIS_REPORT.md) / [PDF](OUTPUT_ANALYSIS_REPORT.pdf): experimental analysis and discussion.
 
 ---
 
