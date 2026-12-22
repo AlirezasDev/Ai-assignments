@@ -15,6 +15,7 @@ A collection of practical Artificial Intelligence assignments implemented from s
 | [commute_optimizer/](commute_optimizer/) | **Commute Optimizer (Local Search)** | Complete-state formulation, loop-free detour & crossover operators, Hill Climbing, Simulated Annealing, Local Beam Search, Genetic Algorithm | [main.py](commute_optimizer/main.py) · [benchmark.py](commute_optimizer/benchmark.py) · [Report](commute_optimizer/REPORT.md) |
 | [violent_pacman/](violent_pacman/) | **Violent Pacman AI (Adversarial Search & MCTS)** | Bounded Minimax, iterative-deepening Alpha-Beta pruning, UCT/UCB1 Monte Carlo Tree Search, BFS-mobility & threat-aware heuristic | [student_assignment.py](violent_pacman/student_assignment.py) · [game.py](violent_pacman/game.py) · [Report](violent_pacman/REPORT.md) |
 | [festival_csp/](festival_csp/) | **Film Festival Scheduling (CSP)** | Unary / Binary / Higher-order constraints, Backtracking vs. MRV + LCV + Forward Checking | [festival_csp.py](festival_csp/festival_csp.py) · [Report](festival_csp/CSP_REPORT.pdf) |
+| [escape_room/](escape_room/) | **Escape Room (UCS & A\* Search)** | Key-dependent state-space modeling, Uniform Cost Search, A\* with relaxed-graph admissible heuristic | [escape_room.py](escape_room/escape_room.py) · [Report](escape_room/ESCAPE_ROOM_REPORT.pdf) |
 
 ---
 
@@ -29,6 +30,7 @@ Ai-assignments/
 ├── commute_optimizer/       # Time-dependent urban routing via Local Search
 ├── violent_pacman/          # Minimax, Alpha-Beta & MCTS agents for Pacman
 ├── festival_csp/            # Film festival CSP scheduler (Backtracking, MRV/LCV/FC)
+├── escape_room/             # Locked-room escape with UCS & A* search
 ├── .gitignore
 ├── LICENSE                  # MIT License
 └── README.md
