@@ -1,0 +1,23 @@
+# Films that must appear in the final schedule
+screen F01
+screen F02
+screen F03
+screen F04
+screen F05
+screen F06
+screen F07
+
+# A fixed screening
+fixed F03 S2 Studio
+
+# Ordering constraints
+after F05 F01
+after F06 F02
+
+# Time conflicts
+conflict F01 F04
+conflict F02 F03
+conflict F05 F07
+
+# At most two films may be shown in the same time slot
+maxConcurrent 2

@@ -1,0 +1,116 @@
+[
+  {
+    "cid": "F01",
+    "title": "Silent Orbit",
+    "director": "Nolan",
+    "allowed_halls": [
+      "Main",
+      "IMAX"
+    ],
+    "available_slots": [
+      "S1",
+      "S2",
+      "S4"
+    ]
+  },
+  {
+    "cid": "F02",
+    "title": "Red Horizon",
+    "director": "Villeneuve",
+    "allowed_halls": [
+      "Main",
+      "IMAX"
+    ],
+    "available_slots": [
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ]
+  },
+  {
+    "cid": "F03",
+    "title": "Paper Moon",
+    "director": "Miyazaki",
+    "allowed_halls": [
+      "Main",
+      "Studio"
+    ],
+    "available_slots": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "cid": "F04",
+    "title": "Deep Frame",
+    "director": "Nolan",
+    "allowed_halls": [
+      "Studio",
+      "IMAX"
+    ],
+    "available_slots": [
+      "S2",
+      "S3",
+      "S5"
+    ]
+  },
+  {
+    "cid": "F05",
+    "title": "Glass City",
+    "director": "Farhadi",
+    "allowed_halls": [
+      "Main",
+      "Studio"
+    ],
+    "available_slots": [
+      "S3",
+      "S4",
+      "S5"
+    ]
+  },
+  {
+    "cid": "F06",
+    "title": "Last Signal",
+    "director": "Villeneuve",
+    "allowed_halls": [
+      "Studio",
+      "IMAX"
+    ],
+    "available_slots": [
+      "S1",
+      "S3",
+      "S4",
+      "S5"
+    ]
+  },
+  {
+    "cid": "F07",
+    "title": "Blue Window",
+    "director": "Farhadi",
+    "allowed_halls": [
+      "Main",
+      "IMAX"
+    ],
+    "available_slots": [
+      "S1",
+      "S2",
+      "S5"
+    ]
+  },
+  {
+    "cid": "F08",
+    "title": "Ink Garden",
+    "director": "Miyazaki",
+    "allowed_halls": [
+      "Studio",
+      "Main"
+    ],
+    "available_slots": [
+      "S2",
+      "S4",
+      "S5"
+    ]
+  }
+]

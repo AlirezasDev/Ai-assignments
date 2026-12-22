@@ -14,6 +14,7 @@ A collection of practical Artificial Intelligence assignments implemented from s
 | [spam_detection/](spam_detection/) | **Spam Detection (Probability & Naive Bayes)** | From-scratch Bag-of-Words, Laplace smoothing, log-sum-exp Multinomial Naive Bayes, validation tuning, error & log-odds analysis | [Notebook](spam_detection/SpamDetection.ipynb) · [Implementation Report](spam_detection/IMPLEMENTATION_REPORT.md) · [Output Analysis](spam_detection/OUTPUT_ANALYSIS_REPORT.md) |
 | [commute_optimizer/](commute_optimizer/) | **Commute Optimizer (Local Search)** | Complete-state formulation, loop-free detour & crossover operators, Hill Climbing, Simulated Annealing, Local Beam Search, Genetic Algorithm | [main.py](commute_optimizer/main.py) · [benchmark.py](commute_optimizer/benchmark.py) · [Report](commute_optimizer/REPORT.md) |
 | [violent_pacman/](violent_pacman/) | **Violent Pacman AI (Adversarial Search & MCTS)** | Bounded Minimax, iterative-deepening Alpha-Beta pruning, UCT/UCB1 Monte Carlo Tree Search, BFS-mobility & threat-aware heuristic | [student_assignment.py](violent_pacman/student_assignment.py) · [game.py](violent_pacman/game.py) · [Report](violent_pacman/REPORT.md) |
+| [festival_csp/](festival_csp/) | **Film Festival Scheduling (CSP)** | Unary / Binary / Higher-order constraints, Backtracking vs. MRV + LCV + Forward Checking | [festival_csp.py](festival_csp/festival_csp.py) · [Report](festival_csp/CSP_REPORT.pdf) |
 
 ---
 
@@ -27,6 +28,7 @@ Ai-assignments/
 ├── spam_detection/          # BoW + Multinomial Naive Bayes spam classifier
 ├── commute_optimizer/       # Time-dependent urban routing via Local Search
 ├── violent_pacman/          # Minimax, Alpha-Beta & MCTS agents for Pacman
+├── festival_csp/            # Film festival CSP scheduler (Backtracking, MRV/LCV/FC)
 ├── .gitignore
 ├── LICENSE                  # MIT License
 └── README.md
