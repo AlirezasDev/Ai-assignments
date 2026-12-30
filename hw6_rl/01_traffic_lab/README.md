@@ -56,7 +56,7 @@ Source: [bonus/fairness_results/summary.csv](bonus/fairness_results/summary.csv)
 
 ## Run
 
-From `hw6_rl/traffic_lab/`:
+From `hw6_rl/01_traffic_lab/`:
 
 ```bash
 python -m venv .venv

@@ -2,7 +2,7 @@
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/) [![Jupyter](https://img.shields.io/badge/Notebooks-Jupyter-orange.svg)]() [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-This repository contains my solutions for six practical Artificial Intelligence homework sets (9 problems total), written in Python. Each problem lives in its own folder with the code or notebook, data/assets, a short README, and the accompanying report.
+This repository contains my solutions for six practical Artificial Intelligence homework sets (10 problems total), written in Python. Each problem lives in its own folder with the code or notebook, data/assets, a short README, and the accompanying report.
 
 ## Contents
 
@@ -43,7 +43,8 @@ This repository contains my solutions for six practical Artificial Intelligence 
 
 | # | Problem | Topics | Main result | Links |
 |---|---|---|---|---|
-| 1 | [Smart Traffic Lights](hw6_rl/traffic_lab/) | Tabular Q-Learning, Linear Approximate Q-Learning (basic/improved), DQN vs. DQN-Linear, FIFO fairness bonus | DQN (-1.384) and Linear Improved (-1.427) solve Large; Fair agent cuts overdue car-ticks by 99.5% | [agents.py](hw6_rl/traffic_lab/agents.py) · [bonus_fairness.py](hw6_rl/traffic_lab/bonus_fairness.py) · [README](hw6_rl/traffic_lab/README.md) · [analysis](hw6_rl/traffic_lab/OUTPUT_ANALYSIS_REPORT.md) |
+| 1 | [Smart Traffic Lights](hw6_rl/01_traffic_lab/) | Tabular Q-Learning, Linear Approximate Q-Learning (basic/improved), DQN vs. DQN-Linear, FIFO fairness bonus | DQN (-1.384) and Linear Improved (-1.427) solve Large; Fair agent cuts overdue car-ticks by 99.5% | [agents.py](hw6_rl/01_traffic_lab/agents.py) · [bonus_fairness.py](hw6_rl/01_traffic_lab/bonus_fairness.py) · [README](hw6_rl/01_traffic_lab/README.md) · [analysis](hw6_rl/01_traffic_lab/OUTPUT_ANALYSIS_REPORT.md) |
+| 2 | [Four Rooms Q-Learning](hw6_rl/02_four_rooms/) | Tabular Q-Learning, off-policy Exploration-Skill, semi-Markov Action-Skill (multi-step backups) | Exploration-Skill speeds up width-4 discovery 4.2x (100% greedy); Action-Skill discovers width-8 goal in 5/6 seeds | [notebook](hw6_rl/02_four_rooms/four_rooms_q_learning.ipynb) · [README](hw6_rl/02_four_rooms/README.md) · [analysis](hw6_rl/02_four_rooms/OUTPUT_ANALYSIS_REPORT.md) |
 
 ## Layout
 
@@ -63,7 +64,8 @@ Ai-assignments/
 ├── hw5_mdp/
 │   └── spacex_mdp_lander/
 ├── hw6_rl/
-│   └── traffic_lab/
+│   ├── 01_traffic_lab/
+│   └── 02_four_rooms/
 ├── .gitignore
 ├── LICENSE
 └── README.md
