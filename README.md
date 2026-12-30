@@ -2,7 +2,7 @@
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/) [![Jupyter](https://img.shields.io/badge/Notebooks-Jupyter-orange.svg)]() [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-This repository contains my solutions for five practical Artificial Intelligence homework sets (8 problems total), written in Python. Each problem lives in its own folder with the code or notebook, data/assets, a short README, and the accompanying report.
+This repository contains my solutions for six practical Artificial Intelligence homework sets (9 problems total), written in Python. Each problem lives in its own folder with the code or notebook, data/assets, a short README, and the accompanying report.
 
 ## Contents
 
@@ -39,6 +39,12 @@ This repository contains my solutions for five practical Artificial Intelligence
 |---|---|---|---|---|
 | 1 | [SpaceX Booster Landing](hw5_mdp/spacex_mdp_lander/) | Finite MDP (18,228 states), vectorized Value Iteration, Policy Iteration (sparse linear and iterative) | VI and PI agree to 4.97e-14; 91.9% landing rate with altitude-scaled wind | [notebook](hw5_mdp/spacex_mdp_lander/SpaceX_MDP_Lander.ipynb) · [README](hw5_mdp/spacex_mdp_lander/README.md) · [report](hw5_mdp/spacex_mdp_lander/OUTPUT_REPORT.pdf) |
 
+### HW6: Reinforcement Learning
+
+| # | Problem | Topics | Main result | Links |
+|---|---|---|---|---|
+| 1 | [Smart Traffic Lights](hw6_rl/traffic_lab/) | Tabular Q-Learning, Linear Approximate Q-Learning (basic/improved), DQN vs. DQN-Linear, FIFO fairness bonus | DQN (-1.384) and Linear Improved (-1.427) solve Large; Fair agent cuts overdue car-ticks by 99.5% | [agents.py](hw6_rl/traffic_lab/agents.py) · [bonus_fairness.py](hw6_rl/traffic_lab/bonus_fairness.py) · [README](hw6_rl/traffic_lab/README.md) · [analysis](hw6_rl/traffic_lab/OUTPUT_ANALYSIS_REPORT.md) |
+
 ## Layout
 
 ```text
@@ -56,6 +62,8 @@ Ai-assignments/
 │   └── bayesian_network/
 ├── hw5_mdp/
 │   └── spacex_mdp_lander/
+├── hw6_rl/
+│   └── traffic_lab/
 ├── .gitignore
 ├── LICENSE
 └── README.md

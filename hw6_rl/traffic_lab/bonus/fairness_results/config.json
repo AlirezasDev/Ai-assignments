@@ -1,0 +1,66 @@
+{
+  "check": false,
+  "steps": 40000,
+  "horizon": 240,
+  "eval_episodes": 16,
+  "high": 0.7,
+  "low": 0.08,
+  "threshold": 20,
+  "beta": [
+    0.05,
+    0.15,
+    0.4
+  ],
+  "alpha": 0.01,
+  "gamma": 0.95,
+  "epsilon_start": 1.0,
+  "epsilon_final": 0.05,
+  "decay_fraction": 0.7,
+  "seed": 0,
+  "dqn_model": "final_results\\large_dqn_seed0.npz",
+  "output": "bonus\\fairness_results",
+  "model_settings": [
+    {
+      "setting_id": 0,
+      "algorithm": "linear-improved",
+      "beta": 0.0,
+      "filename": "linear-improved_setting00.npz"
+    },
+    {
+      "setting_id": 1,
+      "algorithm": "reward-only",
+      "beta": 0.05,
+      "filename": "reward-only_setting01.npz"
+    },
+    {
+      "setting_id": 1,
+      "algorithm": "fair",
+      "beta": 0.05,
+      "filename": "fair_setting01.npz"
+    },
+    {
+      "setting_id": 2,
+      "algorithm": "reward-only",
+      "beta": 0.15,
+      "filename": "reward-only_setting02.npz"
+    },
+    {
+      "setting_id": 2,
+      "algorithm": "fair",
+      "beta": 0.15,
+      "filename": "fair_setting02.npz"
+    },
+    {
+      "setting_id": 3,
+      "algorithm": "reward-only",
+      "beta": 0.4,
+      "filename": "reward-only_setting03.npz"
+    },
+    {
+      "setting_id": 3,
+      "algorithm": "fair",
+      "beta": 0.4,
+      "filename": "fair_setting03.npz"
+    }
+  ]
+}

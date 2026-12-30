@@ -1,0 +1,245 @@
+{
+  "small_value_iteration_test": {
+    "reward_per_step": -0.5669791666666666,
+    "discounted_return": -9.664029040481735,
+    "mean_queue": 3.433333333333333,
+    "dropped_per_episode": 10.75,
+    "switches_per_episode": 13.34375,
+    "served_per_episode": 68.8125
+  },
+  "generalization_update": {
+    "key_s1": [
+      6,
+      0,
+      6,
+      0,
+      3,
+      0,
+      3,
+      0,
+      0
+    ],
+    "key_s2": [
+      7,
+      1,
+      7,
+      1,
+      3,
+      0,
+      3,
+      0,
+      0
+    ],
+    "key_s3": [
+      0,
+      7,
+      0,
+      7,
+      0,
+      3,
+      0,
+      3,
+      0
+    ],
+    "tabular_s1_after": [
+      -0.8,
+      0.0
+    ],
+    "tabular_s2_before": [
+      0.0,
+      0.0
+    ],
+    "tabular_s2_after": [
+      0.0,
+      0.0
+    ],
+    "linear_s1_before": [
+      0.0,
+      0.0
+    ],
+    "linear_s1_after": [
+      -0.08427091420557106,
+      0.0
+    ],
+    "linear_s2_before": [
+      0.0,
+      0.0
+    ],
+    "linear_s2_after": [
+      -0.092776304031637,
+      0.0
+    ],
+    "linear_s3_before": [
+      0.0,
+      0.0
+    ],
+    "linear_s3_after": [
+      -0.01549977789189749,
+      0.0
+    ],
+    "dot_f1_f2": 4.638815201581851,
+    "dot_f1_f3": 0.7749888945948746
+  },
+  "policy_slice_analysis": {
+    "extra_features": {
+      "ns=10,ew=2,phase=0": [
+        -0.6667,
+        -0.53
+      ],
+      "ns=10,ew=2,phase=1": [
+        0.6667,
+        0.53
+      ],
+      "ns=2,ew=10,phase=0": [
+        0.6667,
+        -0.53
+      ],
+      "ns=2,ew=10,phase=1": [
+        -0.6667,
+        0.53
+      ]
+    },
+    "models": {
+      "linear-basic": {
+        "ns=10,ew=2": {
+          "phase0_NS_green": {
+            "q_keep": -59.5245,
+            "q_switch": -60.8649,
+            "q_gap": -1.3404,
+            "decision": "Keep"
+          },
+          "phase1_EW_green": {
+            "q_keep": -57.6858,
+            "q_switch": -61.7614,
+            "q_gap": -4.0757,
+            "decision": "Keep"
+          },
+          "phase_effect": -2.7353
+        },
+        "ns=2,ew=10": {
+          "phase0_NS_green": {
+            "q_keep": -52.7017,
+            "q_switch": -54.5408,
+            "q_gap": -1.8391,
+            "decision": "Keep"
+          },
+          "phase1_EW_green": {
+            "q_keep": -50.863,
+            "q_switch": -55.4373,
+            "q_gap": -4.5744,
+            "decision": "Keep"
+          },
+          "phase_effect": -2.7353
+        },
+        "phase_effect_grid_min": -2.7353,
+        "phase_effect_grid_max": -2.7353,
+        "phase_effect_grid_std": 0.0
+      },
+      "linear-improved": {
+        "ns=10,ew=2": {
+          "phase0_NS_green": {
+            "q_keep": -42.4136,
+            "q_switch": -53.9087,
+            "q_gap": -11.4951,
+            "decision": "Keep"
+          },
+          "phase1_EW_green": {
+            "q_keep": -54.1454,
+            "q_switch": -46.9342,
+            "q_gap": 7.2112,
+            "decision": "Switch"
+          },
+          "phase_effect": 18.7063
+        },
+        "ns=2,ew=10": {
+          "phase0_NS_green": {
+            "q_keep": -45.7828,
+            "q_switch": -44.8606,
+            "q_gap": 0.9222,
+            "decision": "Switch"
+          },
+          "phase1_EW_green": {
+            "q_keep": -41.1503,
+            "q_switch": -47.4752,
+            "q_gap": -6.3249,
+            "decision": "Keep"
+          },
+          "phase_effect": -7.247
+        },
+        "phase_effect_grid_min": -13.7354,
+        "phase_effect_grid_max": 25.1946,
+        "phase_effect_grid_std": 8.5833
+      },
+      "dqn": {
+        "ns=10,ew=2": {
+          "phase0_NS_green": {
+            "q_keep": -38.0926,
+            "q_switch": -44.4699,
+            "q_gap": -6.3773,
+            "decision": "Keep"
+          },
+          "phase1_EW_green": {
+            "q_keep": -41.443,
+            "q_switch": -40.8755,
+            "q_gap": 0.5675,
+            "decision": "Switch"
+          },
+          "phase_effect": 6.9447
+        },
+        "ns=2,ew=10": {
+          "phase0_NS_green": {
+            "q_keep": -39.618,
+            "q_switch": -40.4043,
+            "q_gap": -0.7864,
+            "decision": "Keep"
+          },
+          "phase1_EW_green": {
+            "q_keep": -37.6302,
+            "q_switch": -42.7182,
+            "q_gap": -5.0881,
+            "decision": "Keep"
+          },
+          "phase_effect": -4.3017
+        },
+        "phase_effect_grid_min": -8.8407,
+        "phase_effect_grid_max": 8.5607,
+        "phase_effect_grid_std": 3.9908
+      },
+      "dqn-linear": {
+        "ns=10,ew=2": {
+          "phase0_NS_green": {
+            "q_keep": -48.7522,
+            "q_switch": -50.0116,
+            "q_gap": -1.2594,
+            "decision": "Keep"
+          },
+          "phase1_EW_green": {
+            "q_keep": -47.6272,
+            "q_switch": -50.8922,
+            "q_gap": -3.2651,
+            "decision": "Keep"
+          },
+          "phase_effect": -2.0057
+        },
+        "ns=2,ew=10": {
+          "phase0_NS_green": {
+            "q_keep": -46.9549,
+            "q_switch": -48.4723,
+            "q_gap": -1.5174,
+            "decision": "Keep"
+          },
+          "phase1_EW_green": {
+            "q_keep": -45.8299,
+            "q_switch": -49.3529,
+            "q_gap": -3.5231,
+            "decision": "Keep"
+          },
+          "phase_effect": -2.0056
+        },
+        "phase_effect_grid_min": -2.0057,
+        "phase_effect_grid_max": -2.0056,
+        "phase_effect_grid_std": 0.0
+      }
+    }
+  }
+}

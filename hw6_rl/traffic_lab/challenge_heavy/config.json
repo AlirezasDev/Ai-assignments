@@ -1,0 +1,17 @@
+{
+  "models": [
+    "final_results\\large_tabular_seed0.npz",
+    "final_results\\large_linear-basic_seed0.npz",
+    "final_results\\large_linear-improved_seed0.npz",
+    "final_results\\large_dqn_seed0.npz",
+    "final_results\\large_dqn-linear_seed0.npz"
+  ],
+  "output": "challenge_heavy",
+  "high": 0.78,
+  "low": 0.1,
+  "block": 30,
+  "episodes": 8,
+  "seed": 8123,
+  "switch_cost": 0.2,
+  "drop_cost": 1.0
+}

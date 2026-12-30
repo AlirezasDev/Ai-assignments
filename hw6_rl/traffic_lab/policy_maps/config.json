@@ -1,0 +1,17 @@
+{
+  "models": [
+    "final_results\\large_tabular_seed0.npz",
+    "final_results\\large_linear-basic_seed0.npz",
+    "final_results\\large_linear-improved_seed0.npz",
+    "final_results\\large_dqn_seed0.npz",
+    "final_results\\large_dqn-linear_seed0.npz"
+  ],
+  "rates": [
+    0.65,
+    0.12,
+    0.65,
+    0.12
+  ],
+  "capacity": 12,
+  "tie_tolerance": 1e-06
+}
